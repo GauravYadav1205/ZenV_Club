@@ -66,3 +66,9 @@ function Print(name, age) {
 }
 console.log(Print("Gaurav", 24));
 */
+
+function Subtraction(a, b) {
+  return a - b;
+}
+
+console.log(Subtraction(20, 10));
